@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background-color: black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.firstheading {
+  color: white;
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.todoform {
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.inputfield {
+  height: 30px;
+  width: 300px;
+  border: 3px solid yellow;
+  background-color: black;
+  color: white;
+}
+.butn {
+  height: 40px;
+  width: 80px;
+  background-color: greenyellow;
+  font-size: 20px;
+}
+.listtodo {
+  color: white;
+}
+.label-text {
+  word-wrap: break-word;
+}
+
+.checktodo {
+  text-decoration: line-through;
+  color: var(--text-color-primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.todocontainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* centers all todo lines */
+  justify-content: center;
+  margin-left: calc(50% - 150px);
+  gap: 15px; /* space between each todo line */
+}
+
+.divclass {
+  display: flex;
+  flex-direction: row; /* ensure horizontal layout */
+  align-items: center;
+  justify-content: center;
+  background: #111;
+  border-radius: 8px;
+  padding: 10px 20px;
+  width: fit-content;
+  gap: 25px;
+  color: white;
+  white-space: nowrap; /* keeps everything on one line */
+}
+
+/* Checkbox + label alignment */
+.box {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #0d6efd; /* blue border */
+  border-radius: 4px;
+  background-color: black;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+  margin-right: 10px;
+}
+
+.box:checked {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+.box:checked::after {
+  content: "✓";
+  color: white;
+  font-weight: bold;
+  position: absolute;
+  left: 3px;
+  top: -1px;
+}
+
+/* Text label */
+.listtodo {
+  flex: 1;
+  color: white;
+  margin-left: 10px;
+}
+
+/* Delete button */
+.button {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.button:hover {
+  background-color: darkred;
+}
+.box:checked {
+  background-color: black; /* black tick background */
+  border-color: greenyellow;
+}
+.box:checked::after {
+  content: "✓";
+  color: white;
+  font-weight: bold;
+  position: absolute;
+  left: 3px;
+  top: -1px;
+}
